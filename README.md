@@ -42,6 +42,48 @@ A simple one-page monthly budget with a budget-vs-actual chart.
 
 **Download:** [templates/monthly-budget-planner.xlsx](templates/monthly-budget-planner.xlsx)
 
+## 3. Job Application Tracker (lite)
+
+![Job application tracker preview](images/job-application-tracker-lite-preview.png)
+
+Log every application in one table: status drop-down, applied date, follow-up date (overdue rows turn red) and a small summary with counts by status and your response rate.
+
+**Tutorial:** [How to track job applications in Excel (response-rate funnel)](https://cmsjhlabs.github.io/posts/job-application-tracker-excel-response-rate-funnel.html)
+
+**Download:** [job-application-tracker-lite.xlsx](https://github.com/cmsjhlabs/free-excel-templates/raw/main/templates/job-application-tracker-lite.xlsx)
+
+## 4. Savings Goal Tracker (lite)
+
+![Savings goal tracker preview](images/savings-goal-tracker-lite-preview.png)
+
+Up to 10 goals with target, saved so far and target date. Shows how much to put aside per month for each goal, a % saved bar and the monthly total.
+
+**Tutorial:** [Sinking funds in Excel: monthly amount per savings goal](https://cmsjhlabs.github.io/posts/sinking-funds-excel-savings-goals-monthly-amount.html)
+
+**Download:** [savings-goal-tracker-lite.xlsx](https://github.com/cmsjhlabs/free-excel-templates/raw/main/templates/savings-goal-tracker-lite.xlsx)
+
+## 5. Recipe Cost Calculator (lite)
+
+![Recipe cost calculator preview](images/recipe-cost-calculator-lite-preview.png)
+
+One recipe card: ingredient, pack size, pack price and quantity used give the cost per portion and a suggested menu price at your target food cost %.
+
+**Tutorial:** [Recipe costing in Excel: food cost % and menu pricing](https://cmsjhlabs.github.io/posts/recipe-costing-excel-food-cost-menu-pricing.html)
+
+**Download:** [recipe-cost-calculator-lite.xlsx](https://github.com/cmsjhlabs/free-excel-templates/raw/main/templates/recipe-cost-calculator-lite.xlsx)
+
+## 6. Debt Payoff Tracker (lite)
+
+![Debt payoff tracker preview](images/debt-payoff-tracker-lite-preview.png)
+
+Up to 5 debts ranked in snowball order (smallest balance first), with a months-to-payoff estimate and payoff month for each. If a payment doesn't cover the interest, it tells you instead of showing an error.
+
+**Tutorial:** [Debt snowball vs avalanche in Excel: payoff schedule](https://cmsjhlabs.github.io/posts/debt-snowball-avalanche-excel-payoff-schedule.html). For a full month-by-month rollover plan, try the free [debt snowball calculator](https://cmsjhlabs.github.io/tools/debt-snowball-calculator.html).
+
+**Download:** [debt-payoff-tracker-lite.xlsx](https://github.com/cmsjhlabs/free-excel-templates/raw/main/templates/debt-payoff-tracker-lite.xlsx)
+
+The four "lite" templates are single-sheet, single-purpose versions with fictional sample rows (just clear or overtype them). Fuller paid versions are in the [JH Labs store](https://jhlabs.gumroad.com/).
+
 ## Compatibility
 
 Excel 2019, 2021 and Microsoft 365 on Mac and Windows. No macros. Not tested in Google Sheets or Numbers.
