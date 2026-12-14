@@ -105,7 +105,15 @@ If you need more than the free versions:
 - [13-Week Cash Flow](https://jhlabs.gumroad.com/l/odgoaa)
 - [Budget Tracker](https://jhlabs.gumroad.com/l/ltldcd)
 - [Gantt Planner](https://jhlabs.gumroad.com/l/uviysk)
+- [CRM & Sales Pipeline](https://jhlabs.gumroad.com/l/phrkuz)
+- [Employee Shift Schedule & Timesheet](https://jhlabs.gumroad.com/l/csswje)
+- [Rental Property Tracker](https://jhlabs.gumroad.com/l/ygycdr)
+- [Social Media Content Calendar](https://jhlabs.gumroad.com/l/ffsuqe)
+- [Business Expense & Mileage Tracker](https://jhlabs.gumroad.com/l/vtmvfb)
+- [Cash Book & Profit/Loss](https://jhlabs.gumroad.com/l/absxkk)
+- [Habit & Goal Tracker 2027](https://jhlabs.gumroad.com/l/vluav)
 - [Small Business Bundle](https://jhlabs.gumroad.com/l/gbkwpr)
+- [Complete Small Business Bundle, 10 templates](https://jhlabs.gumroad.com/l/cvncor)
 
 ## License
 
