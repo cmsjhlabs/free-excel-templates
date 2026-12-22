@@ -114,6 +114,8 @@ If you need more than the free versions:
 - [Habit & Goal Tracker 2027](https://jhlabs.gumroad.com/l/vluav)
 - [Small Business Bundle](https://jhlabs.gumroad.com/l/gbkwpr)
 - [Complete Small Business Bundle, 10 templates](https://jhlabs.gumroad.com/l/cvncor)
+- [Personal Finance Excel Pack, 10 templates](https://jhlabs.gumroad.com/l/mlagjr)
+- [Small Business Accounting & Admin Excel Pack, 9 templates](https://jhlabs.gumroad.com/l/ybmkfn)
 
 ## License
 
